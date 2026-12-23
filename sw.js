@@ -1,10 +1,11 @@
-const version = "806c68fe9e5d7173";
-const files = ["assets/index-BFN2188B.css","assets/index-BL30ZV7Q.js","coast.png","icon-180.png","icon-192.png","icon-512.png","index.html","manifest.webmanifest","sail.svg"];
+const version = "bd12d3a0b8086be8";
+const files = ["assets/index-BSst9yXn.js","assets/index-rDiDIHmW.css","coast.png","icon-180.png","icon-192.png","icon-512.png","index.html","manifest.webmanifest","sail.svg"];
 // Precache only this release. A new worker waits until active study sessions close.
 const scope = self.registration.scope
 const prefix = 'qingyu:' + scope + ':'
 const current = prefix + version
-const resources = files.map((path) => new URL(path, scope).href)
+// Pages redirects /index.html to /. A redirected response cannot serve a navigation.
+const resources = files.map((path) => (path === 'index.html' ? scope : new URL(path, scope).href))
 self.addEventListener('install', (event) => {
   event.waitUntil(
     caches
@@ -29,7 +30,7 @@ self.addEventListener('activate', (event) => {
 self.addEventListener('fetch', (event) => {
   const url = new URL(event.request.url)
   url.search = ''
-  const target = url.href === scope ? new URL('index.html', scope).href : url.href
+  const target = url.href === new URL('index.html', scope).href ? scope : url.href
   if (event.request.method !== 'GET' || !resources.includes(target)) return
   event.respondWith(
     caches
