@@ -1,5 +1,5 @@
-const version = "d9e0fe5c7309e67a";
-const files = ["assets/index-9uFlKpdm.css","assets/index-DSPWbY-5.js","coast.png","icon-180.png","icon-192.png","icon-512.png","index.html","manifest.webmanifest","sail.svg"];
+const version = "0df98fb4c1042120";
+const files = ["assets/index-BMF3-XNs.css","assets/index-DDnyJhKF.js","coast.png","icon-180.png","icon-192.png","icon-512.png","index.html","manifest.webmanifest","sail.svg"];
 // Precache only this release. A new worker waits until active study sessions close.
 const scope = self.registration.scope
 const prefix = 'qingyu:' + scope + ':'
