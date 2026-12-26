@@ -1,1 +1,20 @@
-<svg width="48" height="48" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><rect width="48" height="48" rx="14" fill="#3068f5"/><path d="M25 6 9 30q7-3 16 1Z" fill="#fff"/><path d="M28 14v17q5-2 11-2Z" fill="#8fdefe"/><path d="M6 32q6-2 16 1t20-2q-4 10-18 8Q12 37 6 32" fill="white"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+<defs>
+<linearGradient id="sky" x2=".7" y2="1"><stop stop-color="#242061"/><stop offset=".6" stop-color="#722efe"/><stop offset="1" stop-color="#111435"/></linearGradient>
+<linearGradient id="fur" x2=".3" y2="1"><stop stop-color="white"/><stop offset=".52" stop-color="#e8e5ff"/><stop offset="1" stop-color="#9583ff"/></linearGradient>
+<linearGradient id="glass" x2=".5" y2="1"><stop stop-color="#38246e"/><stop offset=".6" stop-color="#090f2f"/></linearGradient>
+</defs>
+<rect width="128" height="128" fill="url(#sky)"/>
+<path fill="#a079ff" d="M0 94L128 33v13L0 117zM40 128l88-49v5z"/>
+<path fill="#78ffff" d="M0 120l88-42L0 126zM128 14L90 36l38-16z"/>
+<path fill="white" d="M51 7l2 7 7 2-7 2-2 7-2-7-7-2 7-2zM108 91l3 10 10 3-10 3-3 10-3-10-10-3 10-3z"/>
+<g transform="rotate(-9 64 64)" stroke="#151037" stroke-width="4" stroke-linejoin="round">
+<path fill="url(#fur)" d="M19 63Q14 37 22 15Q30 14 49 33Q64 29 79 33Q98 14 106 15Q113 36 109 63C119 123 9 123 19 63Z"/>
+<path fill="#9034fb" stroke="none" d="M26 49L27 25L42 38ZM102 49L101 25L86 38Z"/>
+<rect x="23" y="44" width="82" height="52" rx="26" fill="url(#glass)"/>
+<path stroke="#50ffed" stroke-width="10" stroke-linecap="round" d="M45 61v13m38-13v13"/>
+<path fill="none" stroke="#50ffed" stroke-width="3" stroke-linecap="round" d="M58 80q2 6 6 1q4 5 6-1"/>
+<rect x="8" y="53" width="15" height="33" rx="7" fill="#8141ff"/>
+<rect x="105" y="53" width="15" height="33" rx="7" fill="#8141ff"/>
+<path stroke="#5dfaff" d="M14 61v16m100-16v16"/>
+</g></svg>
